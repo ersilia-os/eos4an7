@@ -23,8 +23,8 @@ Output:
 Output Dimension: 52
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Plasmodium 
-  falciparum from 51 ChEMBL- and PubChem-trained sub-models, plus a 
-  consensus score weighted by sub-model performance and training-set size.
+  falciparum from 51 ChEMBL- and PubChem-trained sub-models, plus a consensus 
+  score weighted by sub-model performance and training-set size.
 Tag:
   - Protozoa
   - Antiparasitic activity
@@ -49,8 +49,8 @@ Docker Architecture:
   - AMD64
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos4an7_v5.sif
-Model Size: 3102.0
-Environment Size: 7923.0
+Model Size: 3156.0
+Environment Size: 7954.0
 Image Size: 4451.62
 Computational Performance 1: 109.84
 Computational Performance 2: 101.5
