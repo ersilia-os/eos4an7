@@ -24,7 +24,7 @@ Output Dimension: 52
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Plasmodium 
   falciparum from 51 ChEMBL- and PubChem-trained sub-models, plus a 
-  quality-weighted consensus score.
+  consensus score weighted by sub-model performance and training-set size.
 Tag:
   - Protozoa
   - Antiparasitic activity
